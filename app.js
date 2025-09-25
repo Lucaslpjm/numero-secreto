@@ -1,6 +1,6 @@
 
 let ListaNumerosSorteados= [];
-let NumeroMaximo=10;
+let NumeroMaximo=100;
 let numeroSecreto = gerarNumeroAleatorio();
 let tentativas=1;
 
@@ -13,7 +13,7 @@ function exibirTextoNaTela(tag,texto){
 
 function mensagemInicial(){
 exibirTextoNaTela('h1','Jogo do Número Secreto');
-exibirTextoNaTela('p','Escolha um nùmero entre 1 e 10');
+exibirTextoNaTela('p','Escolha um nùmero entre 1 e ' + NumeroMaximo);
 }
 
 
